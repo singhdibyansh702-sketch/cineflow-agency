@@ -27,16 +27,26 @@ const SERVICE_OPTIONS = [
   "Custom / Multi-Service Package",
 ];
 
-const BUDGET_OPTIONS = [
-  "Under $500",
-  "$500 – $1,500",
-  "$1,500 – $3,000",
-  "$3,000+",
-  "Prefer to discuss",
-];
+const BUDGET_OPTIONS_BY_CURRENCY = {
+  USD: [
+    "Under $500",
+    "$500 – $1,500",
+    "$1,500 – $3,000",
+    "$3,000+",
+    "Prefer to discuss",
+  ],
+  INR: [
+    "Under ₹25,000",
+    "₹25,000 – ₹75,000",
+    "₹75,000 – ₹2,00,000",
+    "₹2,00,000+",
+    "Prefer to discuss",
+  ],
+} as const;
 
 export function ContactSection() {
   const formRef = useRef<HTMLFormElement>(null);
+  const [currency, setCurrency] = useState<"USD" | "INR">("USD");
   const [errors, setErrors] = useState<FormErrors>({});
   const [touched, setTouched] = useState<Record<string, boolean>>({});
   const [status, setStatus] = useState<"idle" | "submitting" | "success" | "error">(
@@ -465,12 +475,60 @@ export function ContactSection() {
                 </div>
 
                 <div className="sm:col-span-2">
-                  <label
-                    htmlFor="enquiry-budget"
-                    className="block text-sm font-medium text-ink"
-                  >
-                    Budget range <span aria-hidden="true">*</span>
-                  </label>
+                  <div className="flex flex-wrap items-center justify-between gap-2">
+                    <label
+                      htmlFor="enquiry-budget"
+                      className="block text-sm font-medium text-ink"
+                    >
+                      Budget range <span aria-hidden="true">*</span>
+                    </label>
+                    <div
+                      role="group"
+                      aria-label="Select budget currency"
+                      className="inline-flex rounded-full border border-hairline bg-surface p-0.5"
+                    >
+                      <button
+                        type="button"
+                        onClick={() => {
+                          setCurrency("USD");
+                          const select = document.getElementById(
+                            "enquiry-budget"
+                          ) as HTMLSelectElement | null;
+                          if (select && select.value !== "Prefer to discuss") {
+                            select.value = "";
+                          }
+                        }}
+                        aria-pressed={currency === "USD"}
+                        className={`rounded-full px-3 py-1 font-mono text-[11px] font-medium transition-colors cursor-pointer ${
+                          currency === "USD"
+                            ? "bg-ink text-surface"
+                            : "text-ink-muted hover:text-ink"
+                        }`}
+                      >
+                        $ USD
+                      </button>
+                      <button
+                        type="button"
+                        onClick={() => {
+                          setCurrency("INR");
+                          const select = document.getElementById(
+                            "enquiry-budget"
+                          ) as HTMLSelectElement | null;
+                          if (select && select.value !== "Prefer to discuss") {
+                            select.value = "";
+                          }
+                        }}
+                        aria-pressed={currency === "INR"}
+                        className={`rounded-full px-3 py-1 font-mono text-[11px] font-medium transition-colors cursor-pointer ${
+                          currency === "INR"
+                            ? "bg-ink text-surface"
+                            : "text-ink-muted hover:text-ink"
+                        }`}
+                      >
+                        ₹ INR
+                      </button>
+                    </div>
+                  </div>
                   <select
                     id="enquiry-budget"
                     name="budget"
@@ -485,9 +543,9 @@ export function ContactSection() {
                     className={inputBase}
                   >
                     <option value="" disabled>
-                      Select an estimated range
+                      Select an estimated range ({currency === "USD" ? "$" : "₹"})
                     </option>
-                    {BUDGET_OPTIONS.map((opt) => (
+                    {BUDGET_OPTIONS_BY_CURRENCY[currency].map((opt) => (
                       <option key={opt} value={opt}>
                         {opt}
                       </option>
