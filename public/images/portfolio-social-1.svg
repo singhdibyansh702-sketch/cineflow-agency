@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" fill="none">
+  <rect width="960" height="600" fill="#171717"/>
+  <!-- 3x3 Editorial Instagram Grid -->
+  <g transform="translate(210, 60)">
+    <rect x="0" y="0" width="166" height="150" rx="4" fill="#F5F0E8"/>
+    <rect x="184" y="0" width="166" height="150" rx="4" fill="#050505" stroke="#B7A88C" stroke-opacity="0.4"/>
+    <rect x="368" y="0" width="166" height="150" rx="4" fill="#B7A88C"/>
+
+    <rect x="0" y="166" width="166" height="150" rx="4" fill="#050505" stroke="#F5F0E8" stroke-opacity="0.16"/>
+    <rect x="184" y="166" width="166" height="150" rx="4" fill="#EBE4D7"/>
+    <rect x="368" y="166" width="166" height="150" rx="4" fill="#050505" stroke="#B7A88C" stroke-opacity="0.4"/>
+
+    <rect x="0" y="332" width="166" height="150" rx="4" fill="#B7A88C" fill-opacity="0.75"/>
+    <rect x="184" y="332" width="166" height="150" rx="4" fill="#050505" stroke="#F5F0E8" stroke-opacity="0.16"/>
+    <rect x="368" y="332" width="166" height="150" rx="4" fill="#F5F0E8"/>
+  </g>
+</svg>

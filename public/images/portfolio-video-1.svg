@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" fill="none">
+  <defs>
+    <linearGradient id="v1bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1C1A16"/>
+      <stop offset="100%" stop-color="#050505"/>
+    </linearGradient>
+    <linearGradient id="sun" x1="0.2" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#F5F0E8" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#B7A88C" stop-opacity="0.02"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="600" fill="url(#v1bg)"/>
+  <!-- Brutalist architectural light shafts -->
+  <polygon points="180,0 440,0 620,600 280,600" fill="url(#sun)"/>
+  <rect x="140" y="80" width="680" height="440" stroke="#B7A88C" stroke-opacity="0.28" stroke-width="1"/>
+  <!-- Architectural columns -->
+  <rect x="240" y="120" width="90" height="360" fill="#121210" stroke="#F5F0E8" stroke-opacity="0.1"/>
+  <rect x="435" y="120" width="90" height="360" fill="#171715" stroke="#F5F0E8" stroke-opacity="0.12"/>
+  <rect x="630" y="120" width="90" height="360" fill="#0E0E0D" stroke="#F5F0E8" stroke-opacity="0.08"/>
+  <!-- Cinema letterbox & timecode -->
+  <rect x="0" y="0" width="960" height="48" fill="#050505"/>
+  <rect x="0" y="552" width="960" height="48" fill="#050505"/>
+  <text x="48" y="30" fill="#B7A88C" font-family="monospace" font-size="12" letter-spacing="3">24 FPS · 4K LOG-C</text>
+  <text x="800" y="30" fill="#F5F0E8" fill-opacity="0.7" font-family="monospace" font-size="12">00:14:22:08</text>
+  <circle cx="480" cy="300" r="34" fill="#050505" fill-opacity="0.75" stroke="#B7A88C" stroke-width="1.5"/>
+  <polygon points="472,286 496,300 472,314" fill="#F5F0E8"/>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" fill="none">
+  <rect width="960" height="600" fill="#F5F0E8"/>
+  <rect x="56" y="56" width="848" height="488" fill="#050505"/>
+  <rect x="88" y="88" width="784" height="424" stroke="#B7A88C" stroke-opacity="0.4"/>
+  <text x="132" y="190" fill="#B7A88C" font-family="monospace" font-size="14" letter-spacing="4">FOUNDER BRIEFING</text>
+  <text x="132" y="280" fill="#F5F0E8" font-family="Georgia, serif" font-size="62">Built to Last.</text>
+  <line x1="132" y1="322" x2="380" y2="322" stroke="#B7A88C" stroke-width="2"/>
+  <rect x="132" y="366" width="170" height="42" rx="21" fill="#B7A88C"/>
+</svg>

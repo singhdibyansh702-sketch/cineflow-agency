@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" fill="none">
+  <rect width="960" height="600" fill="#050505"/>
+  <circle cx="480" cy="300" r="220" fill="#171717" stroke="#B7A88C" stroke-opacity="0.22"/>
+  <!-- Minimalist mechanical timepiece dial -->
+  <circle cx="480" cy="300" r="144" fill="#0B0B0A" stroke="#B7A88C" stroke-width="2"/>
+  <circle cx="480" cy="300" r="126" stroke="#F5F0E8" stroke-opacity="0.18" stroke-dasharray="2 10" stroke-width="6"/>
+  <line x1="480" y1="300" x2="480" y2="210" stroke="#F5F0E8" stroke-width="3" stroke-linecap="round"/>
+  <line x1="480" y1="300" x2="548" y2="338" stroke="#B7A88C" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="480" cy="300" r="7" fill="#B7A88C"/>
+  <!-- Audio foley track overlay -->
+  <g stroke="#B7A88C" stroke-opacity="0.45" stroke-width="2">
+    <line x1="110" y1="520" x2="850" y2="520" stroke-opacity="0.15"/>
+    <path d="M140 520 L160 492 L180 540 L200 505 L220 532 L240 520"/>
+    <path d="M720 520 L740 498 L760 536 L780 502 L800 528 L820 520"/>
+  </g>
+</svg>

@@ -1,26 +1,135 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  color-scheme: light dark;
+
+  /* Raw palette tokens */
+  --cine-black: #050505;
+  --cine-charcoal: #171717;
+  --cine-charcoal-soft: #222220;
+  --cine-ivory: #f5f0e8;
+  --cine-ivory-soft: #ebe4d7;
+  --cine-white: #ffffff;
+  --cine-gold: #b7a88c;
+  --cine-gold-deep: #8c7a5b;
+  --cine-muted-dark: #a69f93;
+  --cine-muted-light: #5c574f;
+  --cine-border-dark: rgba(245, 240, 232, 0.12);
+  --cine-border-light: rgba(23, 23, 23, 0.12);
+
+  /* Adaptive semantic tokens via light-dark() with fallback */
+  --surface: var(--cine-ivory);
+  --surface-elevated: var(--cine-white);
+  --surface-subtle: var(--cine-ivory-soft);
+  --ink: var(--cine-charcoal);
+  --ink-muted: var(--cine-muted-light);
+  --accent: var(--cine-gold-deep);
+  --accent-contrast: var(--cine-white);
+  --hairline: var(--cine-border-light);
+  --scrollbar-track: #ebe4d7;
+  --scrollbar-thumb: #8c7a5b;
+
+  @media (prefers-color-scheme: dark) {
+    --surface: var(--cine-black);
+    --surface-elevated: var(--cine-charcoal);
+    --surface-subtle: var(--cine-charcoal-soft);
+    --ink: var(--cine-ivory);
+    --ink-muted: var(--cine-muted-dark);
+    --accent: var(--cine-gold);
+    --accent-contrast: var(--cine-black);
+    --hairline: var(--cine-border-dark);
+    --scrollbar-track: #171717;
+    --scrollbar-thumb: #6e6453;
+  }
+
+  @supports (color: light-dark(white, black)) {
+    --surface: light-dark(var(--cine-ivory), var(--cine-black));
+    --surface-elevated: light-dark(var(--cine-white), var(--cine-charcoal));
+    --surface-subtle: light-dark(var(--cine-ivory-soft), var(--cine-charcoal-soft));
+    --ink: light-dark(var(--cine-charcoal), var(--cine-ivory));
+    --ink-muted: light-dark(var(--cine-muted-light), var(--cine-muted-dark));
+    --accent: light-dark(var(--cine-gold-deep), var(--cine-gold));
+    --accent-contrast: light-dark(var(--cine-white), var(--cine-black));
+    --hairline: light-dark(var(--cine-border-light), var(--cine-border-dark));
+    --scrollbar-track: light-dark(#ebe4d7, #171717);
+    --scrollbar-thumb: light-dark(#8c7a5b, #6e6453);
+  }
+
+  /* Map <meta name="color-scheme"> override back to CSS color-scheme */
+  &:has(> head > meta[name="color-scheme"][content="dark"]) {
+    color-scheme: dark;
+  }
+  &:has(> head > meta[name="color-scheme"][content="light"]) {
+    color-scheme: light;
+  }
+
+  accent-color: var(--accent);
+  scrollbar-color: var(--scrollbar-thumb) var(--scrollbar-track);
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-surface: var(--surface);
+  --color-surface-elevated: var(--surface-elevated);
+  --color-surface-subtle: var(--surface-subtle);
+  --color-ink: var(--ink);
+  --color-ink-muted: var(--ink-muted);
+  --color-accent: var(--accent);
+  --color-accent-contrast: var(--accent-contrast);
+  --color-hairline: var(--hairline);
+  --color-gold: #b7a88c;
+  --color-ivory: #f5f0e8;
+  --color-charcoal: #171717;
+  --color-pure-black: #050505;
+
+  --font-sans: var(--font-plus-jakarta), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-cormorant), ui-serif, Georgia, serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, monospace;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
   }
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--surface);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  overflow-x: clip;
+  text-rendering: optimizeLegibility;
+}
+
+/* Visually hidden utility for screen readers & skip links */
+.visually-hidden:where(:not(:focus-within, :active)) {
+  position: absolute !important;
+  clip-path: inset(50%) !important;
+  overflow: hidden !important;
+  width: 1px !important;
+  height: 1px !important;
+  margin: -1px !important;
+  padding: 0 !important;
+  border: 0 !important;
+  white-space: nowrap !important;
+}
+
+/* High-contrast focus indicator */
+:where(a:any-link, button, input, select, textarea, summary):focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+/* Form validation styling only after user interaction */
+.cine-field:is(:user-invalid, .user-invalid-fallback) {
+  border-color: #c43e32;
+}
+
+/* Editorial selection */
+::selection {
+  background-color: var(--accent);
+  color: var(--accent-contrast);
 }

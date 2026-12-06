@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" fill="none">
+  <defs>
+    <radialGradient id="spot" cx="55%" cy="38%" r="65%">
+      <stop offset="0%" stop-color="#B7A88C" stop-opacity="0.24"/>
+      <stop offset="55%" stop-color="#171717" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#050505"/>
+    </radialGradient>
+    <linearGradient id="screenGlow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#22211E"/>
+      <stop offset="100%" stop-color="#0B0B0A"/>
+    </linearGradient>
+    <linearGradient id="goldLine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#B7A88C" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#B7A88C" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#B7A88C" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="750" fill="url(#spot)"/>
+  <!-- Subtle architectural grid -->
+  <g stroke="#F5F0E8" stroke-opacity="0.04" stroke-width="1">
+    <line x1="120" y1="0" x2="120" y2="750"/>
+    <line x1="600" y1="0" x2="600" y2="750"/>
+    <line x1="1080" y1="0" x2="1080" y2="750"/>
+    <line x1="0" y1="150" x2="1200" y2="150"/>
+    <line x1="0" y1="600" x2="1200" y2="600"/>
+  </g>
+  <!-- Calibrated Cinema Monitor -->
+  <rect x="140" y="96" width="920" height="516" rx="18" fill="#111110" stroke="#B7A88C" stroke-opacity="0.32" stroke-width="1.5"/>
+  <rect x="160" y="116" width="880" height="476" rx="8" fill="url(#screenGlow)"/>
+  <!-- Safe-area / viewfinder guides -->
+  <g stroke="#F5F0E8" stroke-opacity="0.22" stroke-width="1">
+    <path d="M200 156H226M200 156V182"/>
+    <path d="M1000 156H974M1000 156V182"/>
+    <path d="M200 552H226M200 552V526"/>
+    <path d="M1000 552H974M1000 552V526"/>
+  </g>
+  <!-- Center Editorial Composition inside monitor -->
+  <rect x="240" y="180" width="460" height="270" rx="4" fill="#171717" stroke="#F5F0E8" stroke-opacity="0.1"/>
+  <circle cx="470" cy="315" r="96" fill="#050505" stroke="#B7A88C" stroke-opacity="0.45" stroke-width="1.2"/>
+  <circle cx="470" cy="315" r="54" stroke="#F5F0E8" stroke-opacity="0.16" stroke-dasharray="4 6"/>
+  <polygon points="458,294 494,315 458,336" fill="#B7A88C"/>
+  <!-- Right Inspector Panel -->
+  <rect x="724" y="180" width="276" height="270" rx="4" fill="#141413" stroke="#F5F0E8" stroke-opacity="0.08"/>
+  <text x="748" y="214" fill="#B7A88C" font-family="monospace" font-size="11" letter-spacing="2">COLOR / LUT 04</text>
+  <rect x="748" y="232" width="228" height="1" fill="#F5F0E8" fill-opacity="0.1"/>
+  <!-- Color wheels -->
+  <circle cx="792" cy="288" r="28" stroke="#B7A88C" stroke-opacity="0.5" stroke-width="1.5"/>
+  <circle cx="862" cy="288" r="28" stroke="#F5F0E8" stroke-opacity="0.28" stroke-width="1.5"/>
+  <circle cx="932" cy="288" r="28" stroke="#B7A88C" stroke-opacity="0.3" stroke-width="1.5"/>
+  <circle cx="796" cy="284" r="4" fill="#B7A88C"/>
+  <circle cx="860" cy="292" r="4" fill="#F5F0E8"/>
+  <circle cx="934" cy="286" r="4" fill="#B7A88C"/>
+  <!-- Tone curve -->
+  <path d="M748 416 C798 410, 848 352, 976 336" stroke="#B7A88C" stroke-width="2" fill="none"/>
+  <line x1="748" y1="418" x2="976" y2="418" stroke="#F5F0E8" stroke-opacity="0.12"/>
+  <!-- NLE Timeline Bar -->
+  <rect x="240" y="472" width="760" height="84" rx="4" fill="#0D0D0C" stroke="#F5F0E8" stroke-opacity="0.08"/>
+  <rect x="260" y="492" width="180" height="16" rx="2" fill="#B7A88C" fill-opacity="0.32" stroke="#B7A88C" stroke-opacity="0.6"/>
+  <rect x="448" y="492" width="250" height="16" rx="2" fill="#F5F0E8" fill-opacity="0.14"/>
+  <rect x="706" y="492" width="140" height="16" rx="2" fill="#B7A88C" fill-opacity="0.24"/>
+  <!-- Audio waveform bars -->
+  <g fill="#B7A88C" fill-opacity="0.45">
+    <rect x="260" y="524" width="3" height="14" rx="1"/><rect x="268" y="520" width="3" height="22" rx="1"/>
+    <rect x="276" y="526" width="3" height="10" rx="1"/><rect x="284" y="518" width="3" height="26" rx="1"/>
+    <rect x="292" y="522" width="3" height="18" rx="1"/><rect x="300" y="525" width="3" height="12" rx="1"/>
+    <rect x="308" y="519" width="3" height="24" rx="1"/><rect x="316" y="523" width="3" height="16" rx="1"/>
+    <rect x="324" y="521" width="3" height="20" rx="1"/><rect x="332" y="526" width="3" height="10" rx="1"/>
+    <rect x="340" y="517" width="3" height="28" rx="1"/><rect x="348" y="522" width="3" height="18" rx="1"/>
+  </g>
+  <!-- Playhead -->
+  <line x1="560" y1="472" x2="560" y2="556" stroke="#F5F0E8" stroke-width="1.5"/>
+  <polygon points="555,472 565,472 560,480" fill="#B7A88C"/>
+  <!-- Stand -->
+  <rect x="556" y="612" width="88" height="46" fill="#171717"/>
+  <rect x="460" y="658" width="280" height="10" rx="5" fill="#1C1C1A" stroke="#B7A88C" stroke-opacity="0.25"/>
+  <rect x="180" y="688" width="840" height="1.5" fill="url(#goldLine)"/>
+</svg>

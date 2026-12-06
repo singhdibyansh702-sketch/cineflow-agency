@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" fill="none">
+  <rect width="960" height="600" fill="#EBE4D7"/>
+  <rect x="104" y="72" width="752" height="456" rx="12" fill="#FFFFFF" stroke="#171717" stroke-opacity="0.12"/>
+  <text x="152" y="132" fill="#8C7A5B" font-family="monospace" font-size="12" letter-spacing="3">MONTHLY PERFORMANCE BRIEF</text>
+  <rect x="152" y="164" width="656" height="1" fill="#171717" fill-opacity="0.1"/>
+  <!-- Clean Bar Chart Mockup -->
+  <g transform="translate(152, 220)" fill="#171717">
+    <rect x="0" y="160" width="52" height="80" rx="4" fill-opacity="0.2"/>
+    <rect x="86" y="120" width="52" height="120" rx="4" fill-opacity="0.35"/>
+    <rect x="172" y="90" width="52" height="150" rx="4" fill-opacity="0.5"/>
+    <rect x="258" y="60" width="52" height="180" rx="4" fill="#8C7A5B"/>
+    <rect x="344" y="40" width="52" height="200" rx="4" fill="#171717"/>
+    <rect x="430" y="10" width="52" height="230" rx="4" fill="#8C7A5B"/>
+  </g>
+</svg>

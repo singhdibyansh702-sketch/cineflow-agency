@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" fill="none">
+  <rect width="960" height="600" fill="#111110"/>
+  <!-- Minimal cinema rig silhouette -->
+  <rect x="310" y="170" width="340" height="230" rx="16" fill="#1B1A17" stroke="#B7A88C" stroke-width="2"/>
+  <circle cx="520" cy="285" r="76" fill="#050505" stroke="#F5F0E8" stroke-opacity="0.4" stroke-width="2"/>
+  <circle cx="520" cy="285" r="42" fill="#171717" stroke="#B7A88C" stroke-width="1.5"/>
+  <rect x="348" y="136" width="110" height="34" rx="6" fill="#B7A88C"/>
+  <!-- Framing callouts -->
+  <line x1="120" y1="150" x2="290" y2="210" stroke="#B7A88C" stroke-opacity="0.6" stroke-dasharray="4 4"/>
+  <rect x="86" y="116" width="150" height="32" rx="4" fill="#F5F0E8"/>
+  <text x="104" y="137" fill="#050505" font-family="monospace" font-size="13" font-weight="bold">RIG BREAKDOWN</text>
+</svg>

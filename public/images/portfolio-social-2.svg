@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" fill="none">
+  <rect width="960" height="600" fill="#050505"/>
+  <!-- 30-day Content Calendar Board -->
+  <rect x="88" y="76" width="784" height="448" rx="12" fill="#171717" stroke="#B7A88C" stroke-opacity="0.3"/>
+  <text x="128" y="128" fill="#B7A88C" font-family="monospace" font-size="13" letter-spacing="3">CONTENT CADENCE · 30 DAYS</text>
+  <g transform="translate(128, 160)">
+    <rect x="0" y="0" width="160" height="140" rx="6" fill="#0B0B0A" stroke="#F5F0E8" stroke-opacity="0.1"/>
+    <rect x="180" y="0" width="160" height="140" rx="6" fill="#0B0B0A" stroke="#B7A88C" stroke-opacity="0.5"/>
+    <rect x="360" y="0" width="160" height="140" rx="6" fill="#0B0B0A" stroke="#F5F0E8" stroke-opacity="0.1"/>
+    <rect x="540" y="0" width="160" height="140" rx="6" fill="#0B0B0A" stroke="#B7A88C" stroke-opacity="0.5"/>
+
+    <rect x="0" y="164" width="160" height="140" rx="6" fill="#0B0B0A" stroke="#B7A88C" stroke-opacity="0.5"/>
+    <rect x="180" y="164" width="160" height="140" rx="6" fill="#0B0B0A" stroke="#F5F0E8" stroke-opacity="0.1"/>
+    <rect x="360" y="164" width="160" height="140" rx="6" fill="#0B0B0A" stroke="#B7A88C" stroke-opacity="0.5"/>
+    <rect x="540" y="164" width="160" height="140" rx="6" fill="#0B0B0A" stroke="#F5F0E8" stroke-opacity="0.1"/>
+  </g>
+</svg>
